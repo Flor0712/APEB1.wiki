@@ -1,4 +1,4 @@
-# _**PROCESO DE INSTALACIÓN**_
+# _**PROCESO DE INSTALACIÓN Y PROGRAMACIÓN**_
 ## _**Estudiante**_: Flor María Valdivieso Bustamante
 ## _**Asignatura**_: Introducción a la programación.
 
